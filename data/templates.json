@@ -87,7 +87,10 @@
         }
       ],
       "followLabel": "Follow Us:",
-      "copyright": "© 2026 CONCEVIA. All Rights Reserved. | Powered By Lestow"
+      "copyright": "© 2026 CONCEVIA. All Rights Reserved.",
+      "poweredByPrefix": "Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByHref": "https://lestow.com/"
     }
   },
   "categories": {

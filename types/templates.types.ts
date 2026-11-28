@@ -28,6 +28,9 @@ export interface FooterData {
   socialLinks: SocialLinkItem[];
   followLabel: string;
   copyright: string;
+  poweredByPrefix: string;
+  poweredByLabel: string;
+  poweredByHref: string;
 }
 
 export interface IvfCentreHeaderData {

@@ -176,7 +176,15 @@ export function Footer({ data }: FooterProps) {
         {/* Bottom Copyright & Social Bar */}
         <div className="mt-10 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-white/75 text-center sm:text-left">
-            {data.copyright}
+            {data.copyright} | {data.poweredByPrefix}{' '}
+            <a
+              href={data.poweredByHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white hover:text-[var(--color-accent)] underline underline-offset-2 transition-colors"
+            >
+              {data.poweredByLabel}
+            </a>
           </p>
 
           <div className="flex items-center gap-3">
