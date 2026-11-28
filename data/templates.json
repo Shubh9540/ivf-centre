@@ -1,0 +1,506 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    },
+    "Footer": {
+      "logo": "/main logo/footer logo.webp",
+      "logoAlt": "Concevia — IVF & Fertility Care",
+      "description": "Advanced fertility care with compassion, expertise and personalized treatment.",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-treatments",
+          "label": "Treatments",
+          "href": "/#services"
+        },
+        {
+          "id": "fl-why-us",
+          "label": "Why Choose Us",
+          "href": "/#why-us"
+        }
+      ],
+      "moreLinksTitle": "Support",
+      "moreLinks": [
+        {
+          "id": "fl-resources",
+          "label": "Patient Resources",
+          "href": "/#services"
+        },
+        {
+          "id": "fl-faq",
+          "label": "FAQs",
+          "href": "/#faq"
+        },
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-contact",
+          "label": "Contact Us",
+          "href": "/#contact"
+        }
+      ],
+      "contactInfoTitle": "Get in Touch",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "address": "123 Main St, New York, NY, USA",
+      "socialLinks": [
+        {
+          "id": "soc-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "soc-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "soc-li",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        },
+        {
+          "id": "soc-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        }
+      ],
+      "followLabel": "Follow Us:",
+      "copyright": "© 2026 CONCEVIA. All Rights Reserved. | Powered By Lestow"
+    }
+  },
+  "categories": {
+    "IvfCentre": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "IvfCentreHeader2": {
+              "logo": "/main logo/header logo.webp",
+              "logoAlt": "Concevia — IVF & Fertility Care",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-treatments",
+                  "label": "Treatment",
+                  "href": "/#services"
+                },
+                {
+                  "id": "nav-why-us",
+                  "label": "Why Choose Us",
+                  "href": "/#why-us"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "Testimonial",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-faq",
+                  "label": "FAQs",
+                  "href": "/#faq"
+                }
+              ],
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/#contact",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "IvfCentreHero2": {
+              "eyebrow": "CONCEVIA IVF & FERTILITY CARE",
+              "titlePrefix": "Your Journey to",
+              "titleHighlight": "Parenthood",
+              "titleSuffix": "Starts Here",
+              "description": "Advanced IVF and personalized fertility treatments with compassionate care and expert guidance.",
+              "ctaLabel": "Book a Consultation",
+              "ctaHref": "/#contact",
+              "image": "/hero/concevia-hero-care.webp",
+              "imageAlt": "Happy mother holding her peaceful newborn baby",
+              "thumbnails": [
+                {
+                  "id": "hero-thumb-1",
+                  "image": "/hero/concevia-hero-thumb-hand.webp",
+                  "alt": "Newborn baby hand holding parent finger"
+                },
+                {
+                  "id": "hero-thumb-2",
+                  "image": "/hero/concevia-hero-thumb-family.webp",
+                  "alt": "Smiling family holding newborn baby"
+                },
+                {
+                  "id": "hero-thumb-3",
+                  "image": "/hero/concevia-hero-thumb-belly.webp",
+                  "alt": "Mother cradling newborn in soft knit blanket"
+                }
+              ],
+              "highlights": [
+                {
+                  "id": "hero-hl-1",
+                  "icon": "team",
+                  "label": "Expert Fertility Team"
+                },
+                {
+                  "id": "hero-hl-2",
+                  "icon": "lab",
+                  "label": "Advanced IVF Technology"
+                },
+                {
+                  "id": "hero-hl-3",
+                  "icon": "heart",
+                  "label": "Personalized Care & Support"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "IvfCentreAboutUs2": {
+              "eyebrow": "ABOUT US",
+              "titlePrefix": "Compassionate Fertility Care for",
+              "titleHighlight": "Growing Families",
+              "description": "At CONCEVIA, we combine medical expertise, advanced reproductive technology and personalized care to support you at every step of your parenthood journey.",
+              "mainImage": "/about/concevia-about-family.webp",
+              "mainImageAlt": "Parents tenderly cradling their newborn baby",
+              "insetImage": "/about/concevia-about-feet.webp",
+              "insetImageAlt": "Parent hands gently holding tiny newborn baby feet",
+              "experienceValue": "15+",
+              "experienceLabel": "Years of Experience",
+              "bullets": [
+                {
+                  "id": "ab-1",
+                  "label": "Experienced Fertility Specialists"
+                },
+                {
+                  "id": "ab-2",
+                  "label": "Advanced IVF & Reproductive Technology"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "IvfCentreWhyChooseUs2": {
+              "eyebrow": "WHY CHOOSE US",
+              "titlePrefix": "Why Families Trust Our",
+              "titleHighlight": "Fertility Experts",
+              "description": "With a commitment to excellence and cutting-edge reproductive technology, we offer a comprehensive range of fertility treatments with compassionate, personalized care.",
+              "cards": [
+                {
+                  "id": "wcu-img-1",
+                  "type": "image",
+                  "src": "/why-choose-us/concevia-why-family.webp",
+                  "alt": "Happy parents holding their newborn baby"
+                },
+                {
+                  "id": "wcu-stat-1",
+                  "type": "stat",
+                  "tone": "blush",
+                  "icon": "doctors",
+                  "target": 500,
+                  "suffix": "+",
+                  "title": "Expert Doctors & Care Team",
+                  "description": "A dedicated team of fertility specialists, embryologists and care professionals focused on your success."
+                },
+                {
+                  "id": "wcu-img-2",
+                  "type": "image",
+                  "src": "/why-choose-us/concevia-why-doctor.webp",
+                  "alt": "Fertility specialist consulting warmly with a patient"
+                },
+                {
+                  "id": "wcu-stat-2",
+                  "type": "stat",
+                  "tone": "mint",
+                  "icon": "centers",
+                  "target": 22,
+                  "suffix": "+",
+                  "title": "Fertility Centers",
+                  "description": "Modern, well-equipped centers designed to provide world-class fertility care close to you."
+                },
+                {
+                  "id": "wcu-img-3",
+                  "type": "image",
+                  "src": "/why-choose-us/concevia-why-feet.webp",
+                  "alt": "Parent hands gently cradling tiny newborn baby feet"
+                },
+                {
+                  "id": "wcu-stat-3",
+                  "type": "stat",
+                  "tone": "mint",
+                  "icon": "awards",
+                  "target": 45,
+                  "suffix": "+",
+                  "title": "IVF Success & Excellence Awards",
+                  "description": "Recognized for our high success rates, advanced treatments and patient-focused care."
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "IvfCentreServices2": {
+              "eyebrow": "OUR TREATMENTS",
+              "titlePrefix": "Comprehensive Fertility",
+              "titleHighlight": "Treatments",
+              "description": "Personalized and advanced fertility solutions to support every step of your parenthood journey.",
+              "items": [
+                {
+                  "id": "trt-ivf",
+                  "icon": "ivf",
+                  "title": "In Vitro Fertilization (IVF)",
+                  "description": "Lab fertilization of eggs for a higher success rate.",
+                  "hoverImage": "/services/concevia-treatment-lab.webp",
+                  "hoverImageAlt": "Embryologist working with IVF microscope in fertility laboratory",
+                  "href": "/#contact"
+                },
+                {
+                  "id": "trt-egg-freezing",
+                  "icon": "egg",
+                  "title": "Egg Freezing",
+                  "description": "Preserve your eggs for a future pregnancy.",
+                  "hoverImage": "/services/concevia-treatment-genetics.webp",
+                  "hoverImageAlt": "Fertility specialist examining cryopreservation samples",
+                  "href": "/#contact"
+                },
+                {
+                  "id": "trt-embryo-freezing",
+                  "icon": "embryo",
+                  "title": "Embryo Freezing",
+                  "description": "High-quality embryos from IVF are frozen for future use.",
+                  "hoverImage": "/services/concevia-treatment-lab.webp",
+                  "hoverImageAlt": "Advanced embryology lab equipment for embryo freezing",
+                  "href": "/#contact"
+                },
+                {
+                  "id": "trt-preservation",
+                  "icon": "preservation",
+                  "title": "Fertility Preservation",
+                  "description": "Egg, sperm, or embryo freezing options for patients.",
+                  "hoverImage": "/services/concevia-treatment-consult.webp",
+                  "hoverImageAlt": "Fertility doctor consulting with expectant mother",
+                  "href": "/#contact"
+                },
+                {
+                  "id": "trt-surrogacy",
+                  "icon": "surrogacy",
+                  "title": "Surrogacy Support",
+                  "description": "Helping individuals & couples find a trusted surrogate.",
+                  "hoverImage": "/services/concevia-treatment-consult.webp",
+                  "hoverImageAlt": "Doctor discussing surrogacy care plan with patient",
+                  "href": "/#contact"
+                },
+                {
+                  "id": "trt-male",
+                  "icon": "male",
+                  "title": "Male Fertility Care",
+                  "description": "Comprehensive diagnostic and treatment options.",
+                  "hoverImage": "/services/concevia-treatment-genetics.webp",
+                  "hoverImageAlt": "Specialist conducting male fertility diagnostic analysis",
+                  "href": "/#contact"
+                },
+                {
+                  "id": "trt-ovulation",
+                  "icon": "ovulation",
+                  "title": "Ovulation Induction",
+                  "description": "Expert diagnosis and care for couples facing miscarriages.",
+                  "hoverImage": "/services/concevia-treatment-consult.webp",
+                  "hoverImageAlt": "Fertility consultation for ovulation induction care",
+                  "href": "/#contact"
+                },
+                {
+                  "id": "trt-pgt",
+                  "icon": "pgt",
+                  "title": "PGT (Genetic Testing)",
+                  "description": "Screen embryos for your genetic conditions.",
+                  "hoverImage": "/services/concevia-treatment-genetics.webp",
+                  "hoverImageAlt": "Preimplantation genetic testing in embryology laboratory",
+                  "href": "/#contact"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "IvfCentreTestimonials2": {
+              "eyebrow": "TESTIMONIALS",
+              "titlePrefix": "Real Stories from Our",
+              "titleHighlight": "Fertility Patients",
+              "image": "/testimonials/concevia-testimonial-parents.webp",
+              "imageAlt": "Happy parents holding their newborn baby",
+              "prevLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "reviewLabel": "From 3K+ Patients, Reviewed on Google",
+              "statValue": "3K+",
+              "statLabel": "Happy Patients",
+              "items": [
+                {
+                  "id": "test-1",
+                  "quote": "Our coordinator guided us through every stage of treatment and made a difficult process feel manageable. She was always available to answer questions, explain the next step and book our appointments on time.",
+                  "authorName": "Priya & Arjun Mehta",
+                  "authorSubtitle": "IVF Parents"
+                },
+                {
+                  "id": "test-2",
+                  "quote": "After years of waiting, Concevia gave us hope and a clear, compassionate treatment plan. The doctors and embryology team treated us like family from our very first consultation.",
+                  "authorName": "Ananya & Rohan Kapoor",
+                  "authorSubtitle": "IVF & ICSI Parents"
+                },
+                {
+                  "id": "test-3",
+                  "quote": "Every appointment was calm, transparent, and deeply reassuring. We felt supported emotionally and medically throughout our entire pregnancy journey.",
+                  "authorName": "Meera & Vikram Nair",
+                  "authorSubtitle": "Egg Freezing & IVF"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "IvfCentreFaq2": {
+              "eyebrow": "FAQS",
+              "titlePrefix": "Frequently Asked",
+              "titleHighlight": "Questions",
+              "description": "Find answers to some of the most common questions about our fertility treatments, process and care.",
+              "image": "/faq/concevia-faq-couple.webp",
+              "imageAlt": "Expectant couple smiling together during maternity care",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "What is IVF and how does it work?",
+                  "answer": "IVF (In Vitro Fertilization) is a fertility treatment where eggs are fertilized with sperm in a specialized lab, and the resulting embryo is transferred to the uterus to achieve pregnancy."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "Who can benefit from IVF treatment?",
+                  "answer": "IVF can help couples and individuals facing blocked fallopian tubes, ovulation disorders, male factor infertility, unexplained infertility, endometriosis, or genetic conditions."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "How long does the IVF process take?",
+                  "answer": "A single IVF cycle typically takes about 4 to 6 weeks from initial ovarian stimulation and egg retrieval through fertilization and embryo transfer."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "What are the chances of success with IVF?",
+                  "answer": "Success rates depend on age, ovarian reserve, embryo quality, and overall health. Our specialists review your diagnostic profile to share realistic, personalized expectations."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "Is the IVF procedure safe?",
+                  "answer": "Yes. IVF is a well-established, closely monitored medical procedure performed under strict clinical and laboratory safety protocols with minimal discomfort."
+                },
+                {
+                  "id": "faq-6",
+                  "question": "Do you offer personalized treatment plans?",
+                  "answer": "Yes, every patient receives an individualized fertility protocol tailored to their medical history, hormone profile, and family-building goals."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "IvfCentreContact2": {
+              "eyebrow": "CONTACT US",
+              "titlePrefix": "Get in Touch with Our",
+              "titleHighlight": "Fertility Team",
+              "description": "Have questions or want to book a consultation? We're here to support you at every step.",
+              "image": "/contact/concevia-contact-doctor.webp",
+              "imageAlt": "Fertility specialist consulting with a patient",
+              "addressLabel": "Our Location",
+              "address": "123 Main St, New York, NY, USA",
+              "callLabel": "Call Us",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "emailLabel": "Email Us",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "formTitle": "Send Us a Message",
+              "namePlaceholder": "Your Name",
+              "emailPlaceholder": "Your Email",
+              "phonePlaceholder": "Phone Number",
+              "datePlaceholder": "Preferred Date",
+              "messagePlaceholder": "Your Message",
+              "submitLabel": "Send Message",
+              "successTitle": "Message Sent Successfully",
+              "successMessage": "Thank you for reaching out to CONCEVIA. Our fertility coordinator will contact you shortly.",
+              "resetLabel": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "IvfCentreHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "IvfCentreAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "IvfCentreServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "IvfCentreWhyChooseUs2"
+        },
+        {
+          "key": "Contact",
+          "component": "IvfCentreContact2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "IvfCentreTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "IvfCentreFaq2"
+        }
+      ]
+    }
+  }
+}

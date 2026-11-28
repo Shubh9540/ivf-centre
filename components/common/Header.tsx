@@ -1,0 +1,107 @@
+'use client';
+
+import { useState } from 'react';
+import Image from 'next/image';
+import Link from 'next/link';
+import { FiMenu, FiPhone, FiX } from 'react-icons/fi';
+import { IvfCentreHeaderData } from '@/types/templates.types';
+
+interface HeaderProps {
+  data: IvfCentreHeaderData;
+}
+
+export function Header({ data }: HeaderProps) {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  return (
+    <header className="sticky top-0 z-50 w-full bg-[var(--color-bg-main)] border-b border-[var(--color-border)] shadow-sm">
+      <div className="max-w-[1280px] mx-auto px-4 lg:px-8 py-2.5 flex items-center justify-between gap-4 lg:gap-8">
+        {/* Left: Brand Logo */}
+        <Link href="/" className="flex items-center shrink-0">
+          <Image
+            src={data.logo}
+            alt={data.logoAlt}
+            width={420}
+            height={120}
+            unoptimized
+            priority
+            className="h-14 sm:h-16 lg:h-[84px] w-auto object-contain"
+          />
+        </Link>
+
+        {/* Right Group: Navigation Links + Contact Us Pill Button */}
+        <div className="hidden lg:flex items-center gap-6 xl:gap-8">
+          <nav
+            aria-label="Primary navigation"
+            className="flex items-center gap-6 xl:gap-8 text-[15px] xl:text-base font-medium text-[var(--color-heading)]"
+          >
+            {data.navLinks.map((link, idx) => (
+              <Link
+                key={`${link.id}-${idx}`}
+                href={link.href}
+                className={`whitespace-nowrap transition-colors py-1.5 ${
+                  idx === 0
+                    ? 'text-[var(--color-primary)] font-semibold border-b-2 border-[var(--color-primary)]'
+                    : 'hover:text-[var(--color-primary)]'
+                }`}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+
+          <Link
+            href={data.ctaHref}
+            className="inline-flex items-center gap-2.5 rounded-full bg-[var(--color-accent)] px-6 py-2.5 text-[15px] font-medium text-white shadow-sm transition-all hover:opacity-90 shrink-0 whitespace-nowrap"
+          >
+            <FiPhone size={16} className="shrink-0" />
+            <span>{data.ctaLabel}</span>
+          </Link>
+        </div>
+
+        {/* Mobile Menu Button */}
+        <button
+          type="button"
+          aria-label={mobileOpen ? data.closeMenuLabel : data.mobileMenuLabel}
+          onClick={() => setMobileOpen((prev) => !prev)}
+          className="lg:hidden p-2 text-[var(--color-heading)] hover:text-[var(--color-primary)] transition-colors"
+        >
+          {mobileOpen ? <FiX size={26} /> : <FiMenu size={26} />}
+        </button>
+      </div>
+
+      {/* Mobile Navigation Drawer */}
+      {mobileOpen && (
+        <div className="lg:hidden absolute top-full left-0 right-0 z-50 bg-[var(--color-bg-main)] border-t border-[var(--color-border)] shadow-lg px-4 py-5 space-y-4">
+          <nav className="flex flex-col gap-3">
+            {data.navLinks.map((link, idx) => (
+              <Link
+                key={`${link.id}-${idx}`}
+                href={link.href}
+                onClick={() => setMobileOpen(false)}
+                className={`text-base font-medium transition-colors ${
+                  idx === 0
+                    ? 'text-[var(--color-primary)] font-semibold'
+                    : 'text-[var(--color-heading)] hover:text-[var(--color-primary)]'
+                }`}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+
+          <div className="pt-3 border-t border-[var(--color-border)]">
+            <Link
+              href={data.ctaHref}
+              onClick={() => setMobileOpen(false)}
+              className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[var(--color-accent)] px-6 py-3 text-base font-medium text-white shadow-sm transition-opacity hover:opacity-90"
+            >
+              <FiPhone size={17} className="shrink-0" />
+              <span>{data.ctaLabel}</span>
+            </Link>
+          </div>
+        </div>
+      )}
+    </header>
+  );
+}
